@@ -1,6 +1,8 @@
+# learnSpark — Spark Setup (Two Modes)
+
 learning course: https://learning.oreilly.com/search/?q=author%3A%22Tathagata%20Das%22&order_by=relevance&rows=100&language=en
 
-# learnSpark — Spark Setup (Two Modes)
+
 
 This project uses **two different ways to run Spark** on macOS:
 
